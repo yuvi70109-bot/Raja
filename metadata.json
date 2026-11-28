@@ -1,0 +1,6 @@
+{
+  "name": "Daybook",
+  "description": "A fast, calm personal and work calendar with month, week, day, and agenda views, recurring events, drag-to-schedule, and iCalendar import/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
